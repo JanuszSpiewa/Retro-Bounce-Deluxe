@@ -30,3 +30,5 @@ Prosta gra zręcznościowo-wspinaczkowa w stylu retro inspirowana klasycznym *Bo
 ## 🚀 Uruchomienie lokalne
 1. Pobierz plik `index.html`.
 2. Otwórz go w dowolnej nowoczesnej przeglądarce internetowej.
+
+Podoba ci się gra?   **[Postaw mi kawę ](ko-fi.com/januszspiewa)**
