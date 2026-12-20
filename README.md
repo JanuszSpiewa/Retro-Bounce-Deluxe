@@ -4,6 +4,8 @@ Prosta gra zręcznościowo-wspinaczkowa w stylu retro inspirowana klasycznym *Bo
 
 🎮 **[Możesz zagrać online bez pobierania](http://bouncing-ball.bounceme.net/)**
 
+🎮 **[Wydanie gry na itch.io](https://januszspiewa.itch.io/retro-bounce-deluxe)**
+
 
 ## 📸 Zrzuty ekranu
 
