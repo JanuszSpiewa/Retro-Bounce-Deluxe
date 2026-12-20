@@ -2,7 +2,8 @@
 
 Prosta gra zręcznościowo-wspinaczkowa w stylu retro inspirowana klasycznym *Bounce*. Cała gra została zamknięta w jednym pliku HTML5 bez zewnętrznych bibliotek i grafik.
 
-🎮 **[Możesz zagrać online bez pobierania](http://bounceme.net)**
+🎮 **[Możesz zagrać online bez pobierania](http://bouncing-ball.bounceme.net/)**
+
 
 ## 📸 Zrzuty ekranu
 
